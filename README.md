@@ -13,10 +13,10 @@ Seek3D inverts this paradigm by mapping 3D models directly into a unified vector
 - **Multimodal Vector Indexing:** Bridges the gap between unstructured 3D mesh assets and natural language by leveraging cross-modal embeddings to index model visual features directly into vector space.
 - **Zero-Shot Natural Language Search:** Enables sub-second spatial querying—allowing users to search for complex visual concepts (e.g., *"orange mech robot"*, *"low-poly character"*, or *"blocky avatar"*) across hundreds of 3D models.
 - **Deterministic RAG Retrieval:** Executes fast cosine-similarity vector matching against an indexed collection of 400+ 3D assets to surface relevant spatial assets with high relevance.
-- **Cloud-Native Deployment:** Fully deployed as an interactive application on Hugging Face Spaces with lightweight Gradio frontend integration.
+- **Cloud-Native Deployment:** Fully deployed as an interactive application on Hugging Face Spaces with a Chainlit-based chat interface.
 
 ### Technical Stack
 
-- **AI & Retrieval:** Python, PyTorch, Cross-Modal Embeddings, Vector Similarity Search (Cosine)
+- **AI & Retrieval:** Python, PyTorch, OpenCLIP, OpenAI Embeddings, Vector Similarity Search (Cosine)
 - **Dataset & Models:** 400+ indexed 3D mesh assets (.obj, .gltf)
-- **Deployment & Interface:** Hugging Face Spaces, Gradio, Git LFS
+- **Deployment & Interface:** Chainlit, Hugging Face Spaces, Hugging Face Hub, WebSockets, Git LFS
